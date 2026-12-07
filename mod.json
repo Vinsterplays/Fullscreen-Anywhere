@@ -1,0 +1,20 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "vinsterplays.fullscreen-anywhere",
+	"name": "Fullscreen Anywhere",
+	"version": "v1.0.0",
+	"developer": "vinsterplays",
+	"description": "Toggle fullscreen anywhere via keybind",
+	"tags": ["universal", "enhancement"],
+	"settings": {
+		"toggle-key": {
+			"type": "keybind",
+			"name": "Toggle Keybind",
+			"description": "Toggles fullscreen",
+			"default": "F11"
+		}
+	}
+}
