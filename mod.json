@@ -8,6 +8,10 @@
 	"version": "v1.0.0",
 	"developer": "vinsterplays",
 	"description": "Toggle fullscreen anywhere via keybind",
+	"links": {
+        "homepage": "https://vinster.dev",
+        "source": "https://github.com/Vinsterplays/Fullscreen-Anywhere"
+    },
 	"tags": ["universal", "enhancement"],
 	"settings": {
 		"toggle-key": {
