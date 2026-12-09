@@ -5,7 +5,7 @@
 	},
 	"id": "vinsterplays.fullscreen-anywhere",
 	"name": "Fullscreen Anywhere",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "vinsterplays",
 	"description": "Toggle fullscreen anywhere via keybind",
 	"links": {
@@ -13,6 +13,9 @@
         "source": "https://github.com/Vinsterplays/Fullscreen-Anywhere"
     },
 	"tags": ["universal", "enhancement"],
+	"incompatibilities": {
+		"alfakynz.linux-fullscreen-fix": "*"
+	},
 	"settings": {
 		"toggle-key": {
 			"type": "keybind",
