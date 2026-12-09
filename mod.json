@@ -14,7 +14,7 @@
     },
 	"tags": ["universal", "enhancement"],
 	"incompatibilities": {
-		"alfakynz.linux-fullscreen-fix": "*"
+		"alfakynz.linux-fullscreen-fix": ">=1.0.0"
 	},
 	"settings": {
 		"toggle-key": {
